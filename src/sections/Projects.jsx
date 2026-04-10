@@ -8,7 +8,7 @@ const projects = [
     title: "Application d’Évaluation Sécurisée avec Codes d’Accès Dynamiques",
     description:
       "ExamSecure : Application desktop JavaFX et MongoDB dédiée à la création et au passage sécurisé de QCM chronométrés. Elle automatise la gestion des examens via une architecture MVC, offrant aux enseignants des analyses statistiques détaillées et aux étudiants un environnement d'évaluation contrôlé.",
-    image: "public/QCMproject.png",
+    image: "/QCMproject.png",
     tags: ["java", "Css", "javafx", "mongodb", "Maven", "git"],
     link: "#",
     FaGithub: "#",
@@ -17,7 +17,7 @@ const projects = [
     title: "Application de gestion d'un hôpital",
     description:
       "Plateforme web de gestion d'un hôpital permettant la gestion des patients, des rendez-vous et des consultations. Interface dédiée pour le médecin, la secrétaire et les patients.",
-    image: "public/hpital.png",
+    image: "/hpital.png",
     tags: ["HTML", "Css", "Bootstrap", "PHP", "MySQL", 'JavaScript'],
     link: "#",
     FaGithub: "#",
@@ -27,7 +27,7 @@ const projects = [
   category: "Front-end & Design",
   description:
     "Conception et développement d'une interface immersive haute performance. Focus sur l'expérience utilisateur (UX), l'accessibilité et l'optimisation des performances avec une architecture de composants réutilisables.",
-  image: "public/portfolio.png", // Une capture de ton site actuel
+  image: "/portfolio.png", // Une capture de ton site actuel
   tags: ["React.js", "Tailwind CSS", "JavaScript"],
   github: "#",
   demo: "#" 
